@@ -734,7 +734,6 @@ body.fit-page #question-img { width: auto; max-width: 100%; max-height: var(--fi
     align-items: center;
     gap: 1rem;
 }
-.finish-icon { font-size: 4rem; margin-bottom: 1rem; animation: bounce 2s infinite; }
 .finish-card h2 { font-size: 2rem; font-weight: 800; color: var(--bg-dark); }
 .final-score-container { margin: 2rem 0; }
 .score-circle {
